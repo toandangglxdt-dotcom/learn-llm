@@ -4,7 +4,6 @@ import os
 import re
 from datetime import datetime
 
-
 class Expense:
     def __init__(self, date, amount, category, note):
         self.date       = date
@@ -158,7 +157,7 @@ while True:
     print('0. Thoát')
 
     # Kiểm tra giá trị người dùng nhập
-    val_err_warn = "Vui lòng nhận số theo nội dung muốn thực hiện!"
+    val_err_warn = "Vui lòng nhập số theo nội dung muốn thực hiện!"
 
     try:
         user_inp = int(input("\nNhập lựa chọn: "))
